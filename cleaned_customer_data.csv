@@ -1,0 +1,10 @@
+Customer_ID,Name,Age,City,Gender,Purchase_Amount,Join_Date
+101,Arun,22.0,Chennai,Male,1500.0,2026-01-10
+102,Rahul,25.0,Chennai,Male,2000.0,2026-10-02
+103,Priya,27.0,Madurai,Female,1800.0,2026-03-15
+104,Meena,30.0,Madurai,Female,1900.0,2026-04-15
+105,John,28.0,Coimbatore,Male,2500.0,2026-05-20
+106,Sara,24.0,Chennai,Female,1200.0,2026-06-10
+107,Kumar,35.0,Trichy,Male,3000.0,2026-07-01
+108,David,29.0,Nagercoil,Male,2200.0,2026-08-15
+109,Anu,26.0,Madurai,Female,1700.0,2026-09-05

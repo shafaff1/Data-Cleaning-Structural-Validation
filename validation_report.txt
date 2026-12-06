@@ -1,0 +1,17 @@
+CUSTOMER DATA CLEANING VALIDATION REPORT
+=============================================
+
+Original Records: 10
+Records After Cleaning: 9
+Missing Values Before: 2
+Duplicate Records Before: 1
+
+Total Records: 9
+Duplicate Customer IDs: 0
+Missing Values: 0
+Invalid Age Records: 0
+Invalid Purchase Amounts: 0
+Invalid Dates: 0
+Data Types Valid: True
+
+Cleaning process completed successfully.
